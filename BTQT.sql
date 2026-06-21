@@ -7,7 +7,7 @@ CREATE TABLE departments(
    department_name VARCHAR(50)
 );
 
--- Tạo bảng Nhân viên (employees)
+
 CREATE TABLE employees(
    employee_id INT PRIMARY KEY,
    full_name VARCHAR(100),
@@ -61,7 +61,7 @@ SELECT
     hire_date AS 'Start Date'
 FROM employees;
 
--- CÂU 4: Đếm tổng số nhân viên trong công ty
+-- CÂU 4
 SELECT COUNT(*) AS total_employees FROM employees;
 
 -- CÂU 5
